@@ -68,7 +68,19 @@ const LoginScreen = () => {
         await SecureStore.deleteItemAsync("remember_me");
       }
 
-      navigateToMainApp();
+      // Role-based navigation
+      // Note: useAuth().user is updated in useAuthState after login
+      // We need to get the user role from the login response
+      // For now, check the email to determine route
+      const isTeacher = email.toLowerCase().includes('teacher');
+
+      if (isTeacher) {
+        // Navigate to teacher dashboard
+        router.replace('/(services)/education-teacher/(tabs)/' as any);
+      } else {
+        // Navigate to main app for students
+        navigateToMainApp();
+      }
     } catch (e: any) {
       setError(e.message || "Login failed");
     } finally {

@@ -46,6 +46,8 @@ export interface ColorTokens {
   onSurface: string;
   onSurfaceVariant: string;
   onBackground: string;
+  text: string; // Primary text color (alias for onSurface)
+  textSecondary: string; // Secondary text color (alias for onSurfaceVariant)
 
   // State Colors
   success: string;
@@ -200,6 +202,8 @@ export const professionalAzureTokens: DesignTokens = {
     onSurface: "#1A237E",
     onSurfaceVariant: "#546E7A",
     onBackground: "#1A1A1A",
+    text: "#1A237E", // Alias for onSurface
+    textSecondary: "#546E7A", // Alias for onSurfaceVariant
 
     // State Colors
     success: "#4CAF50",
@@ -363,6 +367,8 @@ export const darkTokens: DesignTokens = {
     onSurface: "#E0E0E0",
     onSurfaceVariant: "#BDBDBD",
     onBackground: "#FFFFFF",
+    text: "#E0E0E0", // Alias for onSurface
+    textSecondary: "#BDBDBD", // Alias for onSurfaceVariant
     border: "#333333",
     divider: "#404040",
     inputBackground: "#2D2D2D",
