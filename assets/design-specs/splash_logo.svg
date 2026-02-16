@@ -1,0 +1,10 @@
+<svg width="2048" height="2048" viewBox="0 0 2048 2048" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="824" y="824" width="400" height="400" rx="80" fill="#1976D2"/>
+  <text x="1024" y="1050" text-anchor="middle" font-family="Arial" font-size="100" fill="white" font-weight="bold">LOGO</text>
+  
+  <text x="1024" y="1300" text-anchor="middle" font-family="Arial" font-size="80" fill="#1976D2" font-weight="bold">SPLASH LOGO (TRANSPARENT)</text>
+  <text x="1024" y="1400" text-anchor="middle" font-family="Arial" font-size="60" fill="#666">2048 x 2048 px</text>
+  
+  <!-- Boundary Reference -->
+  <rect x="10" y="10" width="2028" height="2028" stroke="#1976D2" stroke-width="4" stroke-dasharray="40 40" opacity="0.3"/>
+</svg>

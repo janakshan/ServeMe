@@ -1,0 +1,12 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Safe Zone Circle (66%) -->
+  <circle cx="512" cy="512" r="337" stroke="#FF5252" stroke-width="4" stroke-dasharray="10 10"/>
+  <text x="512" y="150" text-anchor="middle" font-family="Arial" font-size="30" fill="#FF5252">ANDROID ADAPTIVE FOREGROUND (TRANSPARENT)</text>
+  
+  <!-- Centered Logo Placeholder -->
+  <rect x="362" y="362" width="300" height="300" rx="40" fill="#1976D2"/>
+  <text x="512" y="525" text-anchor="middle" font-family="Arial" font-size="60" fill="white" font-weight="bold">LOGO</text>
+  
+  <text x="512" y="750" text-anchor="middle" font-family="Arial" font-size="30" fill="#666">KEEP LOGO INSIDE RED DASHED CIRCLE</text>
+  <text x="512" y="800" text-anchor="middle" font-family="Arial" font-size="40" fill="#333" font-weight="bold">1024 x 1024 px</text>
+</svg>

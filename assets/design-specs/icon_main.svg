@@ -1,0 +1,8 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#1976D2"/>
+  <circle cx="512" cy="512" r="400" fill="white" fill-opacity="0.1"/>
+  <text x="512" y="480" text-anchor="middle" font-family="Arial" font-size="80" fill="white" font-weight="bold">MAIN APP ICON</text>
+  <text x="512" y="560" text-anchor="middle" font-family="Arial" font-size="40" fill="white">1024 x 1024 px</text>
+  <text x="512" y="620" text-anchor="middle" font-family="Arial" font-size="30" fill="white" opacity="0.8">NO TRANSPARENCY - SOLID BACKGROUND</text>
+  <rect x="2" y="2" width="1020" height="1020" stroke="white" stroke-width="4" stroke-dasharray="20 20" opacity="0.5"/>
+</svg>

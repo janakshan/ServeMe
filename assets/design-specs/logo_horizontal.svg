@@ -1,0 +1,12 @@
+<svg width="400" height="100" viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Small Brand Icon -->
+  <rect x="10" y="20" width="60" height="60" rx="12" fill="#1976D2"/>
+  <path d="M40 35L48 50L60 52L51 61L54 73L40 66L26 73L29 61L20 52L32 50L40 35Z" fill="white"/>
+  
+  <!-- Brand Text -->
+  <text x="85" y="65" font-family="Arial" font-size="42" font-weight="bold" fill="#1976D2">YOUR BRAND</text>
+  
+  <!-- Technical Guides -->
+  <rect x="0.5" y="0.5" width="399" height="99" stroke="#1976D2" stroke-width="1" stroke-dasharray="5 5" opacity="0.3"/>
+  <text x="390" y="90" text-anchor="end" font-family="Arial" font-size="12" fill="#666">HORIZONTAL HEADER LOGO (400x100)</text>
+</svg>

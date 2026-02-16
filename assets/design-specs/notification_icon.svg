@@ -1,0 +1,16 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#f0f0f0"/>
+  
+  <!-- Boundary Reference for 96x96 actual size -->
+  <rect x="152" y="152" width="96" height="96" stroke="#1976D2" stroke-dasharray="5 5"/>
+  
+  <!-- Centered Icon Silhouette (Adjusted to fit inside box) -->
+  <path d="M200 165L212 195L240 200L220 220L226 240L200 230L174 240L180 220L160 200L188 195Z" fill="#1976D2"/>
+  
+  <text x="200" y="80" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#333">ANDROID NOTIFICATION ICON</text>
+  <text x="200" y="110" text-anchor="middle" font-family="Arial" font-size="18" fill="#666">96 x 96 px (Actual Export Size)</text>
+  
+  <text x="200" y="320" text-anchor="middle" font-family="Arial" font-size="16" fill="#FF5252" font-weight="bold">CRITICAL REQUIREMENTS:</text>
+  <text x="200" y="345" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">1. MUST BE MONOCHROME (WHITE ON TRANSPARENT)</text>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial" font-size="14" fill="#333">2. ONLY ALPHA CHANNEL (SILHOUETTE) MATTERS</text>
+</svg>
